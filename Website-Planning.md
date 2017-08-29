@@ -1,4 +1,4 @@
-# Layout brainstorming
+# Layout Brainstorming
 
 # Structure
 
