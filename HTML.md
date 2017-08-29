@@ -1,3 +1,2 @@
-# HTML
-Document HTML changes and additions here
+# Document HTML changes and additions here
 
