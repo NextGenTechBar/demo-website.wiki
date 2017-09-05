@@ -1,3 +1,10 @@
+This is where all website planning materials and documentation will go. Good documentation should be maintained for educational purposes and to help teach the thought process that goes into designing a website.
+
+### Table of Contents
+[Layouts](#layout)  
+[Structures](#structure)  
+[Formatting](#formatting)  
+
 # **[Layout Brainstorming](https://github.com/NextGenTechBar/demo-website/tree/master/Brainstorming/Layouts)**
 Put ideas for crude layouts here
 
